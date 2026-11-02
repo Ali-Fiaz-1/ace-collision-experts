@@ -1,0 +1,17 @@
+{
+    "version": "0.0.1",
+    "configurations": [
+        {
+            "name": "ace-collision-dev",
+            "runtimeExecutable": "C:\\Users\\itsal\\AppData\\Local\\Temp\\claude\\D--Ace-Collision-Experts\\0f11b150-0dfe-4148-b5e6-cfc780cea6c2\\scratchpad\\dev-serve.cmd",
+            "runtimeArgs": [],
+            "port": 8000
+        },
+        {
+            "name": "ace-collision-vite",
+            "runtimeExecutable": "C:\\Users\\itsal\\AppData\\Local\\Temp\\claude\\D--Ace-Collision-Experts\\0f11b150-0dfe-4148-b5e6-cfc780cea6c2\\scratchpad\\dev-vite.cmd",
+            "runtimeArgs": [],
+            "port": 5173
+        }
+    ]
+}
